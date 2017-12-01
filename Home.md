@@ -21,9 +21,11 @@
   
 # プログラムの実行
 - 変換する元のCSVファイルを格納します。  
-作業用のフォルダを決めたら、そのフォルダの下に「rawdata」「output」という名前のフォルダを作成して下さい。  
+作業用のフォルダを決めたら、そのフォルダの下に「rawdata」という名前のフォルダを作成して下さい。
+※2017/12/1修正バージョン以降、「output」フォルダは作業用のフォルダに自動作成されるようになりました。  
 ![exce_pic](https://github.com/nnh/ptosh-csv/wiki/images/Exec/ReadMePic00_1.png)  
-「rawdata」の中に、CSVファイルを入れて下さい。団体名で始まるもの、試験名で始まるものすべて同じフォルダに格納します。  
+  
+- 「rawdata」の中に、CSVファイルを入れて下さい。団体名で始まるもの、試験名で始まるものすべて同じフォルダに格納します。  
 ![exce_pic](https://github.com/nnh/ptosh-csv/wiki/images/Exec/ReadMePic00_2.png)  
   
   
@@ -36,7 +38,12 @@
   
   
 - 「Ptosh-csv.R」がRエディタで開きます。  
-2行目の"JPLSG"、3行目の"ALL-B12"を、変換対象の団体名、試験名に修正して下さい。  
+2行目の"JPLSG"を団体名に修正して下さい。  
+※〇〇〇_registration_YYMMDD_HHMM.csvの「〇〇〇」の部分  
+![exec_pic](https://github.com/nnh/ptosh-csv/wiki/images/Exec/ReadMePic03_2.png)  
+3行目の"ALL-B12"を試験名に修正して下さい。  
+※◎◎◎_シート名_YYMMDD_HHMM.csvの「◎◎◎」の部分  
+![exec_pic](https://github.com/nnh/ptosh-csv/wiki/images/Exec/ReadMePic03_3.png)  
 7行目の"//aronas〜"を、先ほどrawdataのフォルダを作成した場所のフォルダパスに変更して下さい。  
 ![exec_pic](https://github.com/nnh/ptosh-csv/wiki/images/Exec/ReadMePic03_1.png)  
   
@@ -49,7 +56,7 @@
 ![download_pic](https://github.com/nnh/ptosh-csv/wiki/images/Exec/ReadMePic05_1.png)  
   
   
-- 「output」フォルダに変換後のファイルが格納されます。  
+- 作業用フォルダに「output」フォルダが作成され、変換後のファイルが格納されます。  
 「rawdata」フォルダに、変換する前のファイル、変換対象外のファイルが残りますので、必要に応じてご確認下さい。  
 ![download_pic](https://github.com/nnh/ptosh-csv/wiki/images/Exec/ReadMePic06_1.png)  
   
