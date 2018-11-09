@@ -21,11 +21,13 @@
   
 # プログラムの実行
 - 変換する元のCSVファイルを格納します。  
-作業用のフォルダを決めたら、そのフォルダの下に「rawdata」という名前のフォルダを作成して下さい。
+作業用のフォルダを決めたら、そのフォルダの下に「rawdata」という名前のフォルダを作成して下さい。  
 ※2017/12/1修正バージョン以降、「output」フォルダは作業用のフォルダに自動作成されるようになりました。  
 ![exce_pic](https://github.com/nnh/ptosh-csv/wiki/images/Exec/ReadMePic00_1.png)  
   
 - 「rawdata」の中に、CSVファイルを入れて下さい。団体名で始まるもの、試験名で始まるものすべて同じフォルダに格納します。  
+※「団体名_registration_yymmdd_hhmm.csv」「団体名_yymmdd_hhmm.csv」を必ず格納してください。存在しない場合エラーになることがあります。  
+（「yymmdd_hhmm」には日付が入ります。）
 ![exce_pic](https://github.com/nnh/ptosh-csv/wiki/images/Exec/ReadMePic00_2.png)  
   
   
