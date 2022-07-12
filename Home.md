@@ -1,3 +1,7 @@
+# お願い
+R Studioでプログラムを開いた際に、下記のようなメッセージが出た場合は「Install」をクリックしてください。  
+![スクリーンショット 2022-07-12 14 55 51](https://user-images.githubusercontent.com/24307469/178418984-62328bb1-39a0-4d94-b808-601a4cb8cd49.png)
+
 # プログラムのダウンロード
 - githubの画面にて「code」のタブをクリックし、「programs」をクリックします。  
 ![download_pic](https://github.com/nnh/ptosh-csv/wiki/images/Download/ReadMePic01_1.png)  
